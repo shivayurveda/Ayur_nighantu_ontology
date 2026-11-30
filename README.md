@@ -76,4 +76,6 @@ The Sanskrit verses were obtained from the AyurPadaavali platform (https://ayurp
 
 ## Citation
 
-Panuganti, S., Rao, D. M., & Gopi, K. (2026). *An Ontology Driven Knowledge Graph Framework for Semantic Representation of Ayurvedic Nighantus*. [Journal]. [DOI of the paper]. Archived release: [Zenodo DOI].
+Panuganti, S., Rao, D. M., & Gopi, K. (2026). An Ontology Driven Knowledge Graph Framework for Semantic Representation of Ayurvedic Nighantus. [Journal Name]. [DOI of the paper].
+
+Dataset and code: https://doi.org/10.5281/zenodo.24679557
