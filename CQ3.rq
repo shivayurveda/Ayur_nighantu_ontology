@@ -1,0 +1,4 @@
+# CQ3: Which entries decrease (pacify) Pitta?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?e WHERE { ?e :hasDoshaEffect <https://github.com/shivayurveda/Ayur_nighantu_ontology/doshaeffect/PittaDecrease> }

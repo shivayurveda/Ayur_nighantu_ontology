@@ -1,0 +1,4 @@
+# CQ10: Which entries of the Amradi varga of the Dhanvantari Nighantu have the quality Guru?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?e WHERE { ?e :inVarga ?v ; :hasGuna <https://github.com/shivayurveda/Ayur_nighantu_ontology/guna/Guru> . ?v :partOfNighantu <https://github.com/shivayurveda/Ayur_nighantu_ontology/nighantu/DHAN> ; rdfs:label ?l . FILTER(CONTAINS(STR(?l), "आम्रादि")) }

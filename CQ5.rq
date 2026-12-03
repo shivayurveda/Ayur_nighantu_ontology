@@ -1,0 +1,4 @@
+# CQ5: Which entries carry the action Dipana (appetiser) as a whole-substance action?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?e WHERE { VALUES ?l { "दीपन"@sa-Deva "दीपनी"@sa-Deva } ?k rdfs:label ?l . ?e (:hasDoshaKarma|:hasOtherKarma) ?k }

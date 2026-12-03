@@ -1,0 +1,4 @@
+# CQ2: Which entries are Sheeta in virya, Madhura in rasa and Madhura in vipaka?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?e WHERE { ?e :hasVirya <https://github.com/shivayurveda/Ayur_nighantu_ontology/virya/Sheeta> ; :hasRasa <https://github.com/shivayurveda/Ayur_nighantu_ontology/rasa/Madhura> ; :hasVipaka <https://github.com/shivayurveda/Ayur_nighantu_ontology/vipaka/Madhura> }

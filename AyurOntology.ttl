@@ -1,0 +1,175 @@
+@prefix : <https://github.com/shivayurveda/Ayur_nighantu_ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/shivayurveda/Ayur_nighantu_ontology/ontology> a owl:Ontology ;
+    rdfs:label "AyurOntology"@en ;
+    rdfs:comment "Ontology for the pharmacological content of Nighantu entries (OWL 2 DL)."@en .
+
+:Nighantu a owl:Class ; rdfs:label "Nighantu"@en ; rdfs:comment "A source text"@en .
+:Varga a owl:Class ; rdfs:label "Varga"@en ; rdfs:comment "A chapter of a Nighantu"@en .
+:DravyaEntry a owl:Class ; rdfs:label "DravyaEntry"@en ; rdfs:comment "One head-word record of one Nighantu (unit of provenance)"@en .
+:Dravya a owl:Class ; rdfs:label "Dravya"@en ; rdfs:comment "Canonical substance (head-word) concept across texts"@en .
+:Synonym a owl:Class ; rdfs:label "Synonym"@en ; rdfs:comment "A listed name of a substance"@en .
+:PharmacologicalAttribute a owl:Class ; rdfs:label "PharmacologicalAttribute"@en ; rdfs:comment "Superclass of Rasa, Guna, Virya and Vipaka"@en .
+:Rasa a owl:Class ; rdfs:label "Rasa"@en ; rdfs:comment "Taste"@en .
+:Guna a owl:Class ; rdfs:label "Guna"@en ; rdfs:comment "Quality"@en .
+:Virya a owl:Class ; rdfs:label "Virya"@en ; rdfs:comment "Potency"@en .
+:Vipaka a owl:Class ; rdfs:label "Vipaka"@en ; rdfs:comment "Post-digestive effect"@en .
+:Karma a owl:Class ; rdfs:label "Karma"@en ; rdfs:comment "An action term as written in the source (dosha-karma or other)"@en .
+:DoshaEffect a owl:Class ; rdfs:label "DoshaEffect"@en ; rdfs:comment "Normalised effect on Vata, Pitta, Kapha or Tridosha (decrease or increase)"@en .
+:Condition a owl:Class ; rdfs:label "Condition"@en ; rdfs:comment "A disease or symptom named in an action or an indication"@en .
+:QualifiedAssertion a owl:Class ; rdfs:label "QualifiedAssertion"@en ; rdfs:comment "An assertion that holds only for a part or state of the substance"@en .
+
+:Rasa rdfs:subClassOf :PharmacologicalAttribute .
+:Guna rdfs:subClassOf :PharmacologicalAttribute .
+:Virya rdfs:subClassOf :PharmacologicalAttribute .
+:Vipaka rdfs:subClassOf :PharmacologicalAttribute .
+
+[] a owl:AllDisjointClasses ; owl:members ( :Nighantu :Varga :DravyaEntry :Dravya :Synonym :PharmacologicalAttribute :Karma :DoshaEffect :Condition :QualifiedAssertion ) .
+[] a owl:AllDisjointClasses ; owl:members ( :Rasa :Guna :Virya :Vipaka ) .
+
+:inNighantu a owl:ObjectProperty ;
+    rdfs:label "inNighantu"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Nighantu .
+:inNighantu a owl:FunctionalProperty .
+:partOfNighantu a owl:ObjectProperty ;
+    rdfs:label "partOfNighantu"@en ;
+    rdfs:domain :Varga ;
+    rdfs:range :Nighantu .
+:partOfNighantu a owl:FunctionalProperty .
+:inVarga a owl:ObjectProperty ;
+    rdfs:label "inVarga"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Varga .
+:inVarga a owl:FunctionalProperty .
+:describesDravya a owl:ObjectProperty ;
+    rdfs:label "describesDravya"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Dravya .
+:describesDravya a owl:FunctionalProperty .
+:hasSynonym a owl:ObjectProperty ;
+    rdfs:label "hasSynonym"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Synonym .
+:hasAttribute a owl:ObjectProperty ;
+    rdfs:label "hasAttribute"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :PharmacologicalAttribute .
+:hasRasa a owl:ObjectProperty ;
+    rdfs:label "hasRasa"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Rasa ;
+    rdfs:subPropertyOf :hasAttribute .
+:hasGuna a owl:ObjectProperty ;
+    rdfs:label "hasGuna"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Guna ;
+    rdfs:subPropertyOf :hasAttribute .
+:hasVirya a owl:ObjectProperty ;
+    rdfs:label "hasVirya"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Virya ;
+    rdfs:subPropertyOf :hasAttribute .
+:hasVipaka a owl:ObjectProperty ;
+    rdfs:label "hasVipaka"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Vipaka ;
+    rdfs:subPropertyOf :hasAttribute .
+:hasKarma a owl:ObjectProperty ;
+    rdfs:label "hasKarma"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Karma .
+:hasDoshaKarma a owl:ObjectProperty ;
+    rdfs:label "hasDoshaKarma"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Karma ;
+    rdfs:subPropertyOf :hasKarma .
+:hasOtherKarma a owl:ObjectProperty ;
+    rdfs:label "hasOtherKarma"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Karma ;
+    rdfs:subPropertyOf :hasKarma .
+:hasDoshaEffect a owl:ObjectProperty ;
+    rdfs:label "hasDoshaEffect"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :DoshaEffect .
+:hasIndication a owl:ObjectProperty ;
+    rdfs:label "hasIndication"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Condition .
+:hasContraindication a owl:ObjectProperty ;
+    rdfs:label "hasContraindication"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Condition .
+:hasConstituent a owl:ObjectProperty ;
+    rdfs:label "hasConstituent"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range :Dravya .
+:impliesDoshaEffect a owl:ObjectProperty ;
+    rdfs:label "impliesDoshaEffect"@en ;
+    rdfs:domain :Karma ;
+    rdfs:range :DoshaEffect .
+:alleviatesCondition a owl:ObjectProperty ;
+    rdfs:label "alleviatesCondition"@en ;
+    rdfs:domain :Karma ;
+    rdfs:range :Condition .
+:onEntry a owl:ObjectProperty ;
+    rdfs:label "onEntry"@en ;
+    rdfs:domain :QualifiedAssertion ;
+    rdfs:range :DravyaEntry .
+:onEntry a owl:FunctionalProperty .
+:hasQualifiedValue a owl:ObjectProperty ;
+    rdfs:label "hasQualifiedValue"@en ;
+    rdfs:domain :QualifiedAssertion ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( :PharmacologicalAttribute :Karma ) ] .
+:hasQualifiedValue a owl:FunctionalProperty .
+
+:hasDoshaEffect owl:propertyChainAxiom ( :hasDoshaKarma :impliesDoshaEffect ) .
+
+:hasHeadword a owl:DatatypeProperty ;
+    rdfs:label "hasHeadword"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:string .
+:sourceVerse a owl:DatatypeProperty ;
+    rdfs:label "sourceVerse"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:string .
+:sourceWorksheet a owl:DatatypeProperty ;
+    rdfs:label "sourceWorksheet"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:string .
+:sourceRow a owl:DatatypeProperty ;
+    rdfs:label "sourceRow"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:integer .
+:cookingMethod a owl:DatatypeProperty ;
+    rdfs:label "cookingMethod"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:string .
+:constituentLabel a owl:DatatypeProperty ;
+    rdfs:label "constituentLabel"@en ;
+    rdfs:domain :DravyaEntry ;
+    rdfs:range xsd:string .
+:rawLabel a owl:DatatypeProperty ;
+    rdfs:label "rawLabel"@en ;
+    rdfs:range xsd:string .
+:isStandardised a owl:DatatypeProperty ;
+    rdfs:label "isStandardised"@en ;
+    rdfs:range xsd:boolean .
+:viaProperty a owl:DatatypeProperty ;
+    rdfs:label "viaProperty"@en ;
+    rdfs:domain :QualifiedAssertion ;
+    rdfs:range xsd:string .
+:appliesTo a owl:DatatypeProperty ;
+    rdfs:label "appliesTo"@en ;
+    rdfs:domain :QualifiedAssertion ;
+    rdfs:range xsd:string .
+:vargaOrdinal a owl:DatatypeProperty ;
+    rdfs:label "vargaOrdinal"@en ;
+    rdfs:domain :Varga ;
+    rdfs:range xsd:integer .
+

@@ -1,0 +1,4 @@
+# CQ7: List every synonym of Guduchi together with the Nighantu that records it.
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?name ?n WHERE { ?d a :Dravya ; rdfs:label "गुडूची"@sa-Deva . ?e :describesDravya ?d ; :hasSynonym ?s ; :inNighantu ?n . ?s rdfs:label ?name }

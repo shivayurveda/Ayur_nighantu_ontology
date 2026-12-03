@@ -1,0 +1,4 @@
+# CQ9: Which entries have an action that removes jvara (fever)?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?e WHERE { ?c rdfs:label "ज्वर"@sa-Deva . ?k :alleviatesCondition ?c . ?e (:hasDoshaKarma|:hasOtherKarma) ?k }

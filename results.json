@@ -1,0 +1,352 @@
+{
+  "structural": [
+    {
+      "id": "SC1",
+      "check": "Each entry has exactly one text, varga, substance and head word",
+      "items": 2986,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC2",
+      "check": "Domain and range of every object-property assertion",
+      "items": 65522,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC3",
+      "check": "No individual belongs to two disjoint classes",
+      "items": 27101,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC4",
+      "check": "Every substance concept is described by at least one entry",
+      "items": 2219,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC5",
+      "check": "Every synonym is attached to at least one entry",
+      "items": 10747,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC6",
+      "check": "Every qualified assertion is complete (entry, value, property, scope)",
+      "items": 3274,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC7",
+      "check": "Every materialised dosha effect is entailed by the property chain",
+      "items": 3524,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC8",
+      "check": "Every effect entailed by the chain is materialised",
+      "items": 3591,
+      "violations": 0,
+      "passed": true
+    },
+    {
+      "id": "SC9",
+      "check": "The N-Triples file parses without error",
+      "items": 135955,
+      "violations": 0,
+      "passed": true
+    }
+  ],
+  "competency_questions": [
+    {
+      "id": "CQ1",
+      "question": "Which entries state Tikta (bitter) as a whole-substance taste?",
+      "expected": 746,
+      "returned": 746,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ2",
+      "question": "Which entries are Sheeta in virya, Madhura in rasa and Madhura in vipaka?",
+      "expected": 33,
+      "returned": 33,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ3",
+      "question": "Which entries decrease (pacify) Pitta?",
+      "expected": 785,
+      "returned": 785,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ4",
+      "question": "Which entries are described as tridosha-pacifying?",
+      "expected": 207,
+      "returned": 207,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ5",
+      "question": "Which entries carry the action Dipana (appetiser) as a whole-substance action?",
+      "expected": 327,
+      "returned": 327,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ6",
+      "question": "Which distinct substances bear the synonym Amrita (synonym resolution / polysemy)?",
+      "expected": 10,
+      "returned": 10,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ7",
+      "question": "List every synonym of Guduchi together with the Nighantu that records it.",
+      "expected": 76,
+      "returned": 76,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ8",
+      "question": "Which substances are Ushna in one Nighantu but Sheeta in another (cross-text conflict)?",
+      "expected": 46,
+      "returned": 46,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ9",
+      "question": "Which entries have an action that removes jvara (fever)?",
+      "expected": 258,
+      "returned": 258,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ10",
+      "question": "Which entries of the Amradi varga of the Dhanvantari Nighantu have the quality Guru?",
+      "expected": 12,
+      "returned": 12,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ11",
+      "question": "Which substances are recorded in all three Nighantus?",
+      "expected": 216,
+      "returned": 216,
+      "identical": true,
+      "rdflib_returned": null
+    },
+    {
+      "id": "CQ12",
+      "question": "Which entries are Katu in rasa, Ushna in virya and decrease Kapha?",
+      "expected": 250,
+      "returned": 250,
+      "identical": true,
+      "rdflib_returned": null
+    }
+  ],
+  "retrieval_summary": [
+    {
+      "type": "Rasa",
+      "queries": 6,
+      "verse_P": 0.71,
+      "verse_R": 0.79,
+      "verse_F1": 0.71,
+      "cell_P": 0.87,
+      "cell_R": 0.99,
+      "cell_F1": 0.92
+    },
+    {
+      "type": "Virya",
+      "queries": 2,
+      "verse_P": 0.72,
+      "verse_R": 0.45,
+      "verse_F1": 0.44,
+      "cell_P": 0.95,
+      "cell_R": 0.95,
+      "cell_F1": 0.95
+    },
+    {
+      "type": "Vipaka",
+      "queries": 3,
+      "verse_P": 0.1,
+      "verse_R": 0.76,
+      "verse_F1": 0.17,
+      "cell_P": 0.93,
+      "cell_R": 1.0,
+      "cell_F1": 0.96
+    },
+    {
+      "type": "Dosha effect",
+      "queries": 8,
+      "verse_P": 0.39,
+      "verse_R": 0.95,
+      "verse_F1": 0.49,
+      "cell_P": 0.44,
+      "cell_R": 1.0,
+      "cell_F1": 0.54
+    },
+    {
+      "type": "Guna",
+      "queries": 8,
+      "verse_P": 0.48,
+      "verse_R": 0.83,
+      "verse_F1": 0.56,
+      "cell_P": 0.88,
+      "cell_R": 1.0,
+      "cell_F1": 0.93
+    },
+    {
+      "type": "Rasa + Virya",
+      "queries": 6,
+      "verse_P": 0.73,
+      "verse_R": 0.44,
+      "verse_F1": 0.41,
+      "cell_P": 0.91,
+      "cell_R": 0.96,
+      "cell_F1": 0.93
+    },
+    {
+      "type": "Karma",
+      "queries": 10,
+      "verse_P": 0.61,
+      "verse_R": 0.94,
+      "verse_F1": 0.74,
+      "cell_P": 0.7,
+      "cell_R": 1.0,
+      "cell_F1": 0.82
+    },
+    {
+      "type": "Condition",
+      "queries": 10,
+      "verse_P": 0.55,
+      "verse_R": 0.86,
+      "verse_F1": 0.66,
+      "cell_P": 0.7,
+      "cell_R": 1.0,
+      "cell_F1": 0.82
+    },
+    {
+      "type": "All queries",
+      "queries": 53,
+      "verse_P": 0.55,
+      "verse_R": 0.81,
+      "verse_F1": 0.58,
+      "cell_P": 0.75,
+      "cell_R": 0.99,
+      "cell_F1": 0.83
+    }
+  ],
+  "graph_equals_reference": {
+    "queries_run_on_graph": 19,
+    "identical": 19
+  },
+  "grounding": {
+    "rasa": {
+      "assertions": 3008,
+      "with_surface_form": 2950,
+      "pct": 98.1
+    },
+    "virya": {
+      "assertions": 1487,
+      "with_surface_form": 1368,
+      "pct": 92.0
+    },
+    "dosha": {
+      "assertions": 3509,
+      "with_surface_form": 3321,
+      "pct": 94.6
+    }
+  },
+  "cross_text": {
+    "concepts_by_n_texts": [
+      1694,
+      309,
+      216
+    ],
+    "attribute_agreement": {
+      "rasa": {
+        "pairs": 606,
+        "identical": 230,
+        "partial": 298,
+        "none": 78,
+        "identical_pct": 38.0,
+        "partial_pct": 49.2,
+        "none_pct": 12.9
+      },
+      "virya": {
+        "pairs": 418,
+        "identical": 358,
+        "partial": 4,
+        "none": 56,
+        "identical_pct": 85.6,
+        "partial_pct": 1.0,
+        "none_pct": 13.4
+      },
+      "vipaka": {
+        "pairs": 23,
+        "identical": 19,
+        "partial": 4,
+        "none": 0,
+        "identical_pct": 82.6,
+        "partial_pct": 17.4,
+        "none_pct": 0.0
+      }
+    },
+    "distinct_synonyms": 10747,
+    "ambiguous_synonyms": 2513,
+    "ambiguous_pct": 23.4,
+    "max_heads_per_synonym": 20,
+    "most_ambiguous": [
+      [
+        "श्वेता",
+        20
+      ],
+      [
+        "सुगन्धा",
+        20
+      ],
+      [
+        "श्यामा",
+        19
+      ],
+      [
+        "पीतक",
+        17
+      ],
+      [
+        "भद्रा",
+        17
+      ]
+    ]
+  },
+  "cq6_heads": [
+    "आमलकी",
+    "इन्द्रवारुणी",
+    "गुडूची",
+    "ज्योतिष्मती",
+    "नीलदूर्वा",
+    "मद्य",
+    "रक्तत्रिवृत्",
+    "लिङ्गिनी",
+    "सौराष्ट्री",
+    "हरीतकी"
+  ]
+}

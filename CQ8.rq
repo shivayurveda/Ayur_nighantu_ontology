@@ -1,0 +1,4 @@
+# CQ8: Which substances are Ushna in one Nighantu but Sheeta in another (cross-text conflict)?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?d WHERE { ?a :describesDravya ?d ; :inNighantu ?na ; :hasVirya <https://github.com/shivayurveda/Ayur_nighantu_ontology/virya/Ushna> . ?b :describesDravya ?d ; :inNighantu ?nb ; :hasVirya <https://github.com/shivayurveda/Ayur_nighantu_ontology/virya/Sheeta> . FILTER(?na != ?nb) }

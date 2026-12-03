@@ -1,0 +1,4 @@
+# CQ11: Which substances are recorded in all three Nighantus?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?d WHERE { ?e :describesDravya ?d ; :inNighantu ?n } GROUP BY ?d HAVING (COUNT(DISTINCT ?n) = 3)

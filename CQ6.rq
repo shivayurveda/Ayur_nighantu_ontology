@@ -1,0 +1,4 @@
+# CQ6: Which distinct substances bear the synonym Amrita (synonym resolution / polysemy)?
+PREFIX : <https://github.com/shivayurveda/Ayur_nighantu_ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?d WHERE { ?s a :Synonym ; rdfs:label "अमृता"@sa-Deva . ?e :hasSynonym ?s ; :describesDravya ?d }

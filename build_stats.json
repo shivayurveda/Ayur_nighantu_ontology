@@ -1,0 +1,55 @@
+{
+  "entries": 2986,
+  "entries_by_nighantu": {
+    "BHAV": 973,
+    "DHAN": 744,
+    "RAJA": 1269
+  },
+  "vargas": 44,
+  "dravya_concepts": 2219,
+  "concepts_in_1_2_3_texts": [
+    1694,
+    309,
+    216
+  ],
+  "distinct_synonyms": 10747,
+  "entry_synonym_links": 18012,
+  "karma_individuals": 6456,
+  "karma_dosha_other": [
+    803,
+    5653
+  ],
+  "condition_individuals": 1229,
+  "qualified_assertions": 3274,
+  "qualified_by_kind": {
+    "rasa": 432,
+    "guna": 360,
+    "virya": 133,
+    "karma": 2315,
+    "vipaka": 34
+  },
+  "constituents_total_linked": [
+    664,
+    423
+  ],
+  "non_standardised_attribute_values": {
+    "rasa": 49,
+    "virya": 37,
+    "guna": 120,
+    "vipaka": 22
+  },
+  "triples": 135955,
+  "triples_type": 27101,
+  "triples_relation": 65522,
+  "triples_literal": 43332,
+  "individuals": 27101,
+  "dosha_karma_terms": 4226,
+  "dosha_karma_terms_interpreted": 4006,
+  "dosha_karma_interpreted_pct": 94.8,
+  "entries_with_effect": 1964,
+  "validation_sample": {
+    "target condition": 50,
+    "standardised": 40,
+    "non-standardised": 10
+  }
+}
